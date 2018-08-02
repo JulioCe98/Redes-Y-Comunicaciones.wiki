@@ -74,7 +74,8 @@ Cada capa de la red, ofrece ciertos servicios a las capas superiores de la sigui
 
  ======> Uso de los servicios de la capa N-1    ===>    N  ====> Suministro para el nivel N+1
                                             
-
+//
+//
 *FUNCIONAMIENTO DE UNA RED*
 
 
