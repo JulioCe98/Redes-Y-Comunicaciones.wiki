@@ -91,21 +91,3 @@ El *RECEPTOR* se encarga de extraer los paquetes de datos ( a través de la tarj
 Los modelos de referencia son aquellos que definen un alcance y la arquitectura de un sistema, es decir, puede modelarse como un gráfico del sistema. También se pueden definir como modelos que proporcionan una visión integrada de alto nivel de una tecnología y sus datos correspondientes. Se puede utilizar como referencia para la construcciones modelos similares
 
 
-*DIRECCION IP, NOMBRE DE DOMINIO Y UN PUERTO*
-
-Diariamente has escuchado hablar que la mayoría de continentes en el mundo utiliza códigos postales para el envío de cartas o archivos hacia una dirección en especifica. La dirección ip es como un código postal, pero en temas tecnológicos, es un numero que identifica de manera lógica y jerárquica a un dispositivo de comunicación que utiliza un protocolo IP o INTERNET PROTOCOL , que corresponde al nivel de red del modelo TCP/IP.
-
-Los nombres de dominio son la forma para organizar , navegar y entender la web. Sin estos, las direcciones URL serian una serie de números o direcciones ip, que serian bastante complejas de recordar. El nombre de dominio "bautiza" una dirección , de tal manera que sea fácil de recordar.
-
-
-Un puerto es una interfaz que permite el intercambio de diferentes tipos de datos. Puede venir en forma de HARDWARE o LOGICO.
-
-
-
-
-*BIBLIOGRAFIA*
-
-
-https://www.verisign.com/es_LA/website-presence/online/what-is-a-domain-name/index.xhtml
-https://www.heflo.com/es/definiciones/modelo-de-referencia/
- 
