@@ -145,7 +145,7 @@ Define los procedimientos para la transferencia de archivos entre 2 maquinas.
 ==> **SNMP** (Protocolo Simple de Adm de Redes)
 
 
-==> **TELNET (Login Remoto)
+==> **TELNET** (Login Remoto)
 
 Permite convertir la maquina del usuario terminal en una maquina remota. 
 
