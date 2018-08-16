@@ -89,7 +89,7 @@ Tambien, permite que el usuario no se entere de las dificultades que puedan exis
 Este nivel se encarga de utilizar las herramientas de interacción entre el usuario y el software que junto con el hardware permiten que esto sea posible.
 
 
-**TCP/IP (Transmission control protocol / internet protocol) **
+**TCP/IP (Transmission control protocol / internet protocol)**
 
 Es un grupo de protocolos aplicados a redes LAN y WAN. Permite conectar diferentes computadoras con diferentes sistemas operativos a redes no heterogéneas.
 
