@@ -1,4 +1,4 @@
-INTERNET
+**INTERNET**
 
 Es la red basada en IP mas grande del mundo. Es un grupo amorfo de computadoras alrededor del mundo, que se comunican entre si usando IP Protocolos
 
