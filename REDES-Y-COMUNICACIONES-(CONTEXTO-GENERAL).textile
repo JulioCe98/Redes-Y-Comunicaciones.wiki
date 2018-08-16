@@ -70,12 +70,11 @@ En este tipo de redes el intercambio de información es difícil por los siguien
 
 Cada capa de la red, ofrece ciertos servicios a las capas superiores de la siguiente manera:
 
- ======> *CAPAS*
+* ==> *CAPAS*
 
  ======> Uso de los servicios de la capa N-1    ===>    N  ====> Suministro para el nivel N+1
                                             
-//
-//
+
 *FUNCIONAMIENTO DE UNA RED*
 
 
