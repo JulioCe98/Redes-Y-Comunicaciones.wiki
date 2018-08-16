@@ -33,6 +33,85 @@ IP es un protocolo NOAC (No orientado a conexión) responsable de proveer las fu
 
 IP no garantiza la entrega de datos. No se requiere enviar un aviso de que los datos fueron recibidos. Ni el emisor ni el receptor son notificados cuando se presenta algún problema. El reconocimiento de los packages es responsabilidad del protocolo de transporte del nivel superior.
 
+* CLASES DE DIRECCIONES IP
+
+Hasta hace algunos años, el manejo de direcciones IP estaba basado en **Esquemas de direccionamiento Classful**, el cual agrupaba direcciones en 5 clases diferentes, pero debido al agotamiento en las IP , se ha pasado al **Esquema de direccionamiento Classless, donde ya no se manejan tamaños fijos para las porciones de red y host en IP, se utiliza un **Prefijo de RED** que permite identificar cuantos de los its de la dirección corresponden a la id de la red.
+
+* ==> DIRECCIONES CLASSFULL
+
+Las direcciones se encuentran divididas en dos partes:
+
+1) Una que define cuales bits se utilizan para identificar a la red
+
+2) Una que define cuales bits se usan para identificar a cada equipo dentro de la red.
+
+Para identificar cuales equipos se encuentran dentro de una misma red se utiliza la **Mascara de Red**. Este consiste en un nuevo IP en donde todos los bits que corresponden a la red se colocan en uno.
+
+Existen 5 clases (A,B,C,D,E), las 2 ultimas son para situaciones especiales.
+
+* **Clase A(Prefijo/8)** :  Se utiliza para redes con numero grande de host. Permite definir un máximo de : 
+
+==>Host (2^24-2) restando 0.0.0.0 y 1.1.1.1
+
+==>Red (2^7-2) restando 0.0.0.0(ruta x defecto) y 127.0.0.0(loopback)
+
+
+Description : 
+
+==> I Bit es 0
+
+==> Siguientes VII Bits, identifican la red
+
+==> XXIV restantes identifican al host
+
+
+* **Clase B(Prefijo/16)** : Se usan en redes medianas, define  : 
+
+
+==> Capacidad del bloque de direcciones 2^30 corresponde al 25% del espacio de direccionamiento de IPV4
+
+==> Red 2^14
+
+
+ Description : 
+
+==> II primeros bits, 1 y 0
+
+==> RED XIV Siguientes 
+
+==> HOST XVI bits restantes 
+
+
+
+* **Clase C(Prefijo/24)** : Utilizadas para redes LAN , ya que permite:
+
+==> 2^8-2 EQUIPOS
+
+==> 2^29 bloques de direcciones corresponde al 12,5% del total del espacio de direccionamiento IPV4
+
+==> 2^21 REDES
+
+
+Descripción
+
+==> III primeros bits , siempre son 1 1 y 0
+
+==> XXI bits siguientes identifican la RED
+
+==> VIII identifican el HOST
+
+
+* **Clase D** : Uso de comunicaciones MULTICAST, enviar mensajes desde un HOST hacia un grupo de HOSTS dentro de la red
+
+Descripción
+
+==> IV primeros bits en 1110
+
+
+
+* **Clase E** : Uso netamente experimental. Sus 4 primeros bits son 1111
+
+
 **PUERTOS**
 
 Las computadoras que poseen IP tienen miles de puertos lógicos. Estos no son medios físicos. Cada uno de los puertos se identifica entre 1 y 65535. Cada puerto tiene un servicio en particular : 
