@@ -112,6 +112,17 @@ Descripción
 * **Clase E** : Uso netamente experimental. Sus 4 primeros bits son 1111
 
 
+
+* ==> **DIRECCIONES CLASSLESS** 
+
+
+Elimina la idea de clases tradicionales y la noción del campo de subred en la dir IP.Solamente se habla de :
+
+* Prefijo de red
+* Campo de Host
+* Mascara del prefijo
+
+
 **PUERTOS**
 
 Las computadoras que poseen IP tienen miles de puertos lógicos. Estos no son medios físicos. Cada uno de los puertos se identifica entre 1 y 65535. Cada puerto tiene un servicio en particular : 
