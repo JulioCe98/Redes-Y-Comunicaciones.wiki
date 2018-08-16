@@ -33,11 +33,11 @@ IP es un protocolo NOAC (No orientado a conexión) responsable de proveer las fu
 
 IP no garantiza la entrega de datos. No se requiere enviar un aviso de que los datos fueron recibidos. Ni el emisor ni el receptor son notificados cuando se presenta algún problema. El reconocimiento de los packages es responsabilidad del protocolo de transporte del nivel superior.
 
-* CLASES DE DIRECCIONES IP
+* **CLASES DE DIRECCIONES IP**
 
 Hasta hace algunos años, el manejo de direcciones IP estaba basado en **Esquemas de direccionamiento Classful**, el cual agrupaba direcciones en 5 clases diferentes, pero debido al agotamiento en las IP , se ha pasado al **Esquema de direccionamiento Classless, donde ya no se manejan tamaños fijos para las porciones de red y host en IP, se utiliza un **Prefijo de RED** que permite identificar cuantos de los its de la dirección corresponden a la id de la red.
 
-* ==> DIRECCIONES CLASSFULL
+* ==> **DIRECCIONES CLASSFULL**
 
 Las direcciones se encuentran divididas en dos partes:
 
