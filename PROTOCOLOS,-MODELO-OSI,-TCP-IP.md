@@ -110,11 +110,11 @@ Podemos identificar cuatro niveles en este modelo:
 
 * **Nivel Red** ( interred) : Se encarga del movimiento de los paquetes a través de la red. A su vez, los protocolos de este nivel proporcionan servicios que permiten que los datos se intercambien entre equipos residentes en múltiples redes
 
-==> **Nivel Transporte** : Proporciona un flujo de datos entre 2 equipos para el nivel superior. A su vez, asegura la confiabilidad de los datos.
+*  **Nivel Transporte** : Proporciona un flujo de datos entre 2 equipos para el nivel superior. A su vez, asegura la confiabilidad de los datos.
 
 Se encuentra conformado por los protocolos TCP y UDP:
 
-*==> **TCP (Protocolo de control de transporte)** : Provee comunicaciones confiables , orientadas a conexión.Es utilizada en aplicaciones que transmiten grandes cantidades de datos y que requieren un reconocimiento de los datos recibidos
+* ==> **TCP (Protocolo de control de transporte)** : Provee comunicaciones confiables , orientadas a conexión.Es utilizada en aplicaciones que transmiten grandes cantidades de datos y que requieren un reconocimiento de los datos recibidos
 
 es de tipo ORIENTADO A CONEXION ( establece una sesión con el destino). Utiliza un tipo de comunicación denominado FLUJO DE BYTES ( tratados como secuencia de bytes)
 
@@ -124,7 +124,7 @@ Cada segmento es enviado en un datagrama IP , el cual deberá ser compatible con
 
 Como IP no garantiza que los datagrama lleguen en orden, TCP les asigna un numero de secuencia a cada segmento transmitido para lograr la confiabilidad ( Sino llegan, se retransmiten enviando una señal devuelta)
 
-*==> **UDP (Protocolo de data gramas de usuario)** : Provee comunicaciones NOAC (No Orientadas A Conexión) y no garantiza la entrega de los paquetes. Es una conexión NO CONFIABLE.
+* ==> **UDP (Protocolo de data gramas de usuario)** : Provee comunicaciones NOAC (No Orientadas A Conexión) y no garantiza la entrega de los paquetes. Es una conexión NO CONFIABLE.
 
 Se utiliza un "sobre" para enviar la información que tiene como característica el puerto origen, puerto destino y los datos
 
