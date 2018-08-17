@@ -1,4 +1,4 @@
-* 1) Las **MEMORIAS** son siempre potencias de dos
+Las **MEMORIAS** son siempre potencias de dos
 
 **RESPECTO A MEMORIA**
 
