@@ -62,7 +62,7 @@ Se creia que OSI era una invención del gobierno, el cual trataba de obligar a l
 
 * 4) **La capa de enlace** en realidad es una interfaz entre la de red y enlace de datos
 
-* 5)**TCP/IP** no distingue entre la capa física y la de enlace de datos. La física trata sobre la transmisión ( Como se hace?, por donde se hace?). La de enlace limitaba el inicio y el fin de las tramas, ademas de transmitirlas de extremo a extremo de la conexión con grado de confiabilidad
+* 5) **TCP/IP** no distingue entre la capa física y la de enlace de datos. La física trata sobre la transmisión ( Como se hace?, por donde se hace?). La de enlace limitaba el inicio y el fin de las tramas, ademas de transmitirlas de extremo a extremo de la conexión con grado de confiabilidad
 
 * 6) Muchos protocolos fueron **creados dependiendo las necesidades del momento**
 
