@@ -3,7 +3,7 @@ Para introducir esta sección , ambos modelos están basados en el concepto de u
 
 En ambos modelos, las capas que se encuentran arriba de la de transporte son usuarias orientadas a la aplicación del servicio de transporte
 
-En el modelo OSI existen 3 conceptos fundamentales : 
+En el **modelo OSI** existen 3 conceptos fundamentales : 
 
 * **Servicios**
 * **Interfaces**
@@ -16,9 +16,9 @@ La capa de **Interred** del modelo TCP/IP ofrece dos únicos servicios :
 * **Send IP Packet**
 * **Receive IP Packet**
 
-Los protocolos del modelo OSI están ocultos de una mejor forma que el modelo TCP/IP.
+Los protocolos del modelo OSI están ocultos de una mejor forma que el modelo **TCP/IP**.
 
-**Un poco de historia : **
+**Un poco de historia:**
 
 * El **modelo OSI** se ideo antes de inventar los protocolos correspondientes. Eso significaba que el modelo no estaba orientado hacia un conjunto especifico de protocolos, sino que se realizo de manera general. Una gran desventaja fue que los diseñadores no sabían que colocar en cada una de las capas.
 
@@ -65,6 +65,5 @@ Se creia que OSI era una invención del gobierno, el cual trataba de obligar a l
 * 5)**TCP/IP** no distingue entre la capa física y la de enlace de datos. La física trata sobre la transmisión ( Como se hace?, por donde se hace?). La de enlace limitaba el inicio y el fin de las tramas, ademas de transmitirlas de extremo a extremo de la conexión con grado de confiabilidad
 
 * 6) Muchos protocolos fueron **creados dependiendo las necesidades del momento**
-
 
 
