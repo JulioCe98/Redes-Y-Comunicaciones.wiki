@@ -22,7 +22,7 @@ Los protocolos del modelo OSI están ocultos de una mejor forma que el modelo **
 
 * El **modelo OSI** se ideo antes de inventar los protocolos correspondientes. Eso significaba que el modelo no estaba orientado hacia un conjunto especifico de protocolos, sino que se realizo de manera general. Una gran desventaja fue que los diseñadores no sabían que colocar en cada una de las capas.
 
-* En un principio  la capa de **Enlace de Datos* trabajaba con redes Peer to Peer. Cuando se originaron las de difusión , se inserto una nueva subcapa al modelo.
+* En un principio  la capa de **Enlace de Datos** trabajaba con redes Peer to Peer. Cuando se originaron las de difusión , se inserto una nueva subcapa al modelo.
 
 * Con **OSI** las personas empezaron a construir redes, pero estas no coincidían con las especificaciones de los servicios requeridos, de modo que tuvieron que integrar el modelo de subcapas convergentes que permitirían cubrir esas diferencias.
 
