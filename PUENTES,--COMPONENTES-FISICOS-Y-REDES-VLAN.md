@@ -10,7 +10,7 @@ Dos redes LAN tienen el doble de capacidad que una sola, lo que permite al puent
 
 Pero los puentes ideales deberían ser transparentes, en la cual no habría necesidad ni de configurar switches o descargar tablas de enrutamiento. Simplemente conectar cables y seguir. Esto es posible gracias a dos algoritmos:
 
- •	Un algoritmo de aprendizaje hacia atrás para detener el tráfico que se envía a donde no es necesario
+ •	Un algoritmo de aprendizaje hacia atrás para detener el tráfico que se envía a donde no es necesario/n
  •	Un algoritmo de árbol de expansión para romper los ciclos que se forman cuando los switches se conectan entre sí de manera no intencional
 
 **PUENTES DE APRENDIZAJE**
