@@ -10,8 +10,8 @@ Dos redes LAN tienen el doble de capacidad que una sola, lo que permite al puent
 
 Pero los puentes ideales deberían ser transparentes, en la cual no habría necesidad ni de configurar switches o descargar tablas de enrutamiento. Simplemente conectar cables y seguir. Esto es posible gracias a dos algoritmos:
 
-* •	Un algoritmo de aprendizaje hacia atrás para detener el tráfico que se envía a donde no es necesario
-* •	Un algoritmo de árbol de expansión para romper los ciclos que se forman cuando los switches se conectan entre sí de manera no intencional
+ •	Un algoritmo de aprendizaje hacia atrás para detener el tráfico que se envía a donde no es necesario
+ •	Un algoritmo de árbol de expansión para romper los ciclos que se forman cuando los switches se conectan entre sí de manera no intencional
 
 **PUENTES DE APRENDIZAJE**
 
@@ -24,7 +24,7 @@ Cada puente opera en modo promiscuo, es decir, acepta cada una de las tramas que
 Una forma de implementar es con una gran tabla (hash) dentro del puente. Esta, puede listar cada posible destino y a que puerto de salida pertenece. Cuando se conectan por primera vez los puentes, todo el hash está
 a vacío y como no saben dónde se encuentran los destinos utilizan un algoritmo de inundación, es decir:
 
-* •	Todas las tramas que llegan con un destino desconocido se envían por todos los puertos a los que está conectado el puente, excepto por el que llegaron. Luego de esto, los puentes aprenden los destinos y el algoritmo no es necesario aplicarlo de nuevo
+ •	Todas las tramas que llegan con un destino desconocido se envían por todos los puertos a los que está conectado el puente, excepto por el que llegaron. Luego de esto, los puentes aprenden los destinos y el algoritmo no es necesario aplicarlo de nuevo
 
 El algoritmo que usan los puentes es el de aprendizaje hacia atrás. Como los puentes están en modo promiscuo estos ven todas las tramas que se envían desde cualquier puerto. (Estos pueden saber que máquinas están en x puerto). A su vez, también se registra la hora actual al llegar la trama en el hash.
 
@@ -32,9 +32,9 @@ Un procedo en el puente analiza periódicamente la hash y purga todas las entrad
 
 El procedimiento de enrutamiento para una trama entrante depende del puerto por el que llegue y la dirección destino:
 
-* •	Si el puerto para la dir destino es el mismo que el origen se desecha la trama
-* •	Si el puerto para la dir y el origen son diferentes, se reenvía la trama por el destino
-* •	Si se desconoce el puerto destino, se inunda y envía la trama a todos excepto al origen
+  •	Si el puerto para la dir destino es el mismo que el origen se desecha la trama
+  •	Si el puerto para la dir y el origen son diferentes, se reenvía la trama por el destino
+  •	Si se desconoce el puerto destino, se inunda y envía la trama a todos excepto al origen
 
 Un hub conecta todos los puertos entre sí, de modo que la trama que entre por un puerto simplemente se envía por todos los demás.
 
@@ -66,11 +66,17 @@ El proceso:
 Respecto a los dispositivos: 
 
 •	En la capa física se encuentran los repetidores. Estos son dispositivos analógicos que funcionan con señales de los cables a los que están conectados. La señal se limpia, amplifica y pone en otro cable
+
 •	Los hubs poseen varias líneas de entrada que se unen de manera eléctrica. Las tramas que llegan a cualquier línea, se envían por todas las demás. Si llegan al mismo colisionan. No amplifican las señales, las líneas operan a la misma veloc. Son de la capa física
+
 •	En la capa de enlace se encuentran los puentes y switches. Los puentes ofrecen un desempeño muy superior a los hubs, ya que pueden operar las líneas a diferentes velocidades y podría ser con distintos tipos de redes. Si las tramas llegan con más rapidez de los que se pueden transmitir, el puente puede quedar sin espacio en el búfer y empieza a desechar tramas. Pueden diferir en cuanto a longitud de las tramas (errores) , seguridad y calidad de servicio, estas dos últimas respecto a redes LAN ( cifrado en la capa de enlace, prioridades)
+
 •	Los switches son otro nombre de los puentes modernos. La diferencia se relaciona más con la comercialización que con las cuestiones técnicas. Como todas las instalaciones modernas usan enlaces punto a punto, se deben conectar a un switch 
+
 •	Cuando un paquete llega a un enrutador, se quita el encabezado y el terminador de la trama, y se pasa el campo de carga útil de la trama al sw de enrutamiento. Este, usa el encabezado del paquete para elegir una línea de salida. Este sw no ve las dir de las tramas y ni siquiera sabe si el paquete llego por LAN o una línea punto a punto.
+
 •	Las puertas de enlace de transporte conectan dos computadoras que utilizan diferentes protocolos de transporte OAC
+
 •	Las puertas de enlace de aplicación entienden el formato y contenido de los datos y pueden traducir los mensajes de un formato a otro.
 
 
