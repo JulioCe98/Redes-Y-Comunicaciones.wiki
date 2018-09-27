@@ -14,12 +14,18 @@ Hoy en dia la RED es solamente es conocida por compartir recursos como impresora
 *##ELEMENTOS DE LA RED*
 ***
 
+la RED esta compuesta por elementos físicos y lógicos. 
+
 ```
-la RED esta compuesta por elementos físicos y lógicos. Los elementos físicos son tangibles y están compuestos por NODOS y ENLACES . Un ejemplo de elemento físico es la red de conexión de los ferrocarriles, donde los nodos serian las estaciones donde puedes subirte al tren y las vías serian los enlaces. Ahora, contextualizando a nuestro interés NODO seria cualquier dispositivo que funcionara como receptor o emisor de señal. Los ENLACES estarían conformados por redes de cable que en algunos casos seria la famosa FIBRA OPTICA.
+Los elementos físicos son tangibles y están compuestos por NODOS y ENLACES . Un ejemplo de elemento físico es la red de conexión de los ferrocarriles, donde los nodos serian las estaciones donde puedes subirte al tren y las vías serian los enlaces. 
+
+Ahora, contextualizando a nuestro interés NODO seria cualquier dispositivo que funcionara como receptor o emisor de señal. Los ENLACES estarían conformados por redes de cable que en algunos casos seria la famosa FIBRA OPTICA.
 
 ```
 ```
-La RED también esta compuesta por elementos lógicos, estos son los elementos de CONTROL Y ADMINISTRACION DE RED y el SOFTWARE BASICO. Volviendo a nuestro ejemplo de los ferrocarriles, los elementos de control serian los operarios que se encargarían de administrar y controlar el flujo de trenes. El software básico serian los elementos con los cuales los operarios manejarían las herramientas necesarias para mantener un flujo de transporte estable y continuo.
+La RED también esta compuesta por elementos lógicos, estos son los elementos de CONTROL Y ADMINISTRACION DE RED y el SOFTWARE BASICO. 
+
+Volviendo a nuestro ejemplo de los ferrocarriles, los elementos de control serian los operarios que se encargarían de administrar y controlar el flujo de trenes. El software básico serian los elementos con los cuales los operarios manejarían las herramientas necesarias para mantener un flujo de transporte estable y continuo.
 ```
 
 ***
