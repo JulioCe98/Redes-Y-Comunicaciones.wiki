@@ -64,9 +64,9 @@ Se utiliza para redes con numero grande de host. Permite definir un máximo de :
 ==>Host (2^24-2) restando 0.0.0.0 y 1.1.1.1
 
 ==>Red (2^7-2) restando 0.0.0.0(ruta x defecto) y 127.0.0.0(loopback)
-```
+
 Description : 
-```
+
 I Bit es 0
 
 II Siguientes VII Bits, identifican la red
@@ -82,9 +82,9 @@ III XXIV restantes identifican al host
 ==> Capacidad del bloque de direcciones 2^30 corresponde al 25% del espacio de direccionamiento de IPV4
 
 ==> Red 2^14
-```
+
 Description : 
-```
+
 I II primeros bits, 1 y 0
 
 II RED XIV Siguientes 
@@ -102,10 +102,9 @@ Utilizadas para redes LAN , ya que permite:
 ==> 2^29 bloques de direcciones corresponde al 12,5% del total del espacio de direccionamiento IPV4
 
 ==> 2^21 REDES
-```
+
 Descripción
 
-```
 I III primeros bits , siempre son 1 1 y 0
 
 II XXI bits siguientes identifican la RED
