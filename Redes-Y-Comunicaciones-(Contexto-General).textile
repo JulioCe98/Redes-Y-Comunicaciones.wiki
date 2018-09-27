@@ -89,18 +89,19 @@ En este tipo de redes el intercambio de información es difícil por los siguien
 * Poner datos sobre la red y enviarlos
 
 Cada capa de la red, ofrece ciertos servicios a las capas superiores de la siguiente manera:
-```
+
 Uso de los servicios de la capa N-1    ===>    N  ====> Suministro para el nivel N+1
-```    
-***                          
+                          
 ***
 *#FUNCIONAMIENTO DE UNA RED*
 
 Para garantizar el funcionamiento de una red , es necesario tener en cuenta dos conceptos explicados con anterioridad : NODOS y ENLACES. Una vez garantizados estos dos elementos , es necesario tener en cuenta que debe existir datos o archivos que se van a compartir en la comunicación. A su vez introduciremos un concepto fundamental que son los PROTOCOLOS. los PROTOCOLOS  son un conjunto de reglas y procedimientos para comunicarse. Existen muchos protocolos , cada uno de ellos funciona en varios niveles de la red ( y cada nivel describe su función especifica). Los protocolos garantizan un orden entre dos elementos fundamentales , el EMISOR y el RECEPTOR. 
 
-```El *EMISOR* se encarga de dividir los datos en secciones mas pequeñas, luego agrega la dirección donde irán a parar los datos ( dirección de direccionamiento) , luego se preparan los datos para la transmisión real a través de un dispositivo llamado TARJETA ADAPTADORA DE RED. luego se inicia la transmisión hacia el cable de red
+```
+El *EMISOR* se encarga de dividir los datos en secciones mas pequeñas, luego agrega la dirección donde irán a parar los datos ( dirección de direccionamiento) , luego se preparan los datos para la transmisión real a través de un dispositivo llamado TARJETA ADAPTADORA DE RED. luego se inicia la transmisión hacia el cable de red
 
-El *RECEPTOR* se encarga de extraer los paquetes de datos ( a través de la tarjeta adaptadora de red) , luego elimina de los paquetes de datos toda la información de transmisión agregados por el emisor, luego copia los datos en un buffer para reagruparlos y luego se convierten a un formato donde la respectiva aplicación que hará uso de ellos, podrá analizarlos y luego dar evidencia de ellos```
+El *RECEPTOR* se encarga de extraer los paquetes de datos ( a través de la tarjeta adaptadora de red) , luego elimina de los paquetes de datos toda la información de transmisión agregados por el emisor, luego copia los datos en un buffer para reagruparlos y luego se convierten a un formato donde la respectiva aplicación que hará uso de ellos, podrá analizarlos y luego dar evidencia de ellos
+```
 
 ***
 *#MODELOS DE REFERENCIA*
