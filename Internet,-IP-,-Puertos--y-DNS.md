@@ -139,6 +139,11 @@ Elimina la idea de clases tradicionales y la noción del campo de subred en la d
 * Mascara del prefijo
 ```
 
+3 **DIRECCIONES LOOPBACK**
+
+Las direcciones de loopback son aquellas que están reservadas para la comunicación de un host consigo mismo, por ejemplo la dirección 127.0.0.0 o la 127.0.0.1
+
+
 ***
 **#PUERTOS**
 
