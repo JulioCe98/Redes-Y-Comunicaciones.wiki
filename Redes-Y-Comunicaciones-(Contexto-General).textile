@@ -1,4 +1,5 @@
-*REDES*
+***
+*#REDES*
 
 Esta sección me permitira indagar uno de los principales elementos tecnológicos que existen en la actualidad , las REDES. El universo le enseño al ser humano este concepto a través de la naturaleza. Por ejemplo, el reino ARACNIDO construía para la propia supervivencia de la especie mallas denominadas "telarañas ". Otro ejemplo proporcionado por la naturaleza son las *CELULAS*. Estos pequeños organismos, transmiten información unas a otras y construyen el tejido por el cual nosotros estamos constituidos. La naturaleza le enseño al ser humano la belleza de las redes a través de la *SIMBIOSIS*. Este concepto se remota a miles de años atrás, donde organismos fotosintéticos de diferentes especies se ayudaban mutuamente para garantizar su crecimiento y supervivencia.
 
@@ -8,17 +9,25 @@ Ahora, volviendo al mundo real, las redes permiten el INTERCAMBIO de informació
 
 Hoy en dia la RED es solamente es conocida por compartir recursos como impresoras, faxes , entre otras. A modo personal , la red debería ser conocida por su importancia a nivel global, mas no solo por actividades básicas.
 
-*ELEMENTOS DE LA RED*
+***
 
+*##ELEMENTOS DE LA RED*
+
+```
 la RED esta compuesta por elementos físicos y lógicos. Los elementos físicos son tangibles y están compuestos por NODOS y ENLACES . Un ejemplo de elemento físico es la red de conexión de los ferrocarriles, donde los nodos serian las estaciones donde puedes subirte al tren y las vías serian los enlaces. Ahora, contextualizando a nuestro interés NODO seria cualquier dispositivo que funcionara como receptor o emisor de señal. Los ENLACES estarían conformados por redes de cable que en algunos casos seria la famosa FIBRA OPTICA.
 
+```
+```
 La RED también esta compuesta por elementos lógicos, estos son los elementos de CONTROL Y ADMINISTRACION DE RED y el SOFTWARE BASICO. Volviendo a nuestro ejemplo de los ferrocarriles, los elementos de control serian los operarios que se encargarían de administrar y controlar el flujo de trenes. El software básico serian los elementos con los cuales los operarios manejarían las herramientas necesarias para mantener un flujo de transporte estable y continuo.
+```
 
+***
 
-*COMPONENTES , FUNCIONES Y CARACTERISTICAS*
+*##COMPONENTES , FUNCIONES Y CARACTERISTICAS*
 
 La redes están compuestas por : 
 
+```
 * *Servidores* : Son los equipos que proporcionan los recursos compartidos. No nos quedemos con esta definición y vayamos un poco mas allá. Los servidores proporcionan respuestas a las peticiones de los clientes, del mismo modo cuando hace una llamada a un Call-Center o haces una pregunta en google, el servidor tiene la autonomía de atender las peticiones de un cliente y devolverle una respuesta.
 
 * *Clientes* : Son los equipos que tienen acceso a la RED. volviendo a nuestro tipico ejemplo de la red férrea , tenemos que los clientes serian las personas. Dia tras día miles de personas usan este medio de transporte para ir de un lugar a otro. Contextualizando nuestro termino, los clientes serian aquellos dispositivos que tiene algún permiso  o acceso a la RED
@@ -28,46 +37,44 @@ La redes están compuestas por :
 * *Datos compartidos* : Los datos compartidos serian los archivos o datos que son compartidos en la red. 
 
 * *Recursos* : los recursos son todos aquellos elementos que son utilizados por la red, en este caso dispositivos como impresoras, faxes, computadoras, entre otras. A manera personal , en los recursos también están incluidos el tiempo , dinero , persona y dispositivos utilizados para el propio bien de la RED
+```
 
+***
 
-Sus *elementos* son : 
-
-* *Físicos : * los cuales están compuestos por Nodos y Enlaces
-
-* *Lógicos : * los cuales están compuestos por mecanismos de control y administración ( ademas de software básico de comunicaciones.
-
-
-*CLASIFICACION DE LAS REDES*
+*##CLASIFICACION DE LAS REDES*
 
 la clasificación de las redes depende de la distancia geográfica de los nodos  : 
 
+```
 * *LAN* : Son las redes de area LOCAL. Generalmente son de propiedad organizacional, son limitadas en cuanto al numero de usuarios que pueden conectarse a ellas, emplean lineas de alta velocidad y suelen ser de buena calidad
 
 * *WAN* : Son las redes de area AMPLIA. Surgieron porque las redes LAN , ya no soportaban las necesidades grandes. Las LAN crecen hasta convertirse en redes WAN.  Los enlaces suelen ser proporcionados por un portador común y pueden ser lentas y propensas a errores
 
 * *MAN* : Son las redes METROPOLITANAS. Utilizan fibra optica y tecnologias que permiten altas velocidades . No pertenecen a una organización sino a un consorcio de usuarios ( que pueden ser de diferentes organizaciones). Un ejemplo de ello es la RUAV, que es una red destinada a la comunicación interinstitucional.
+```
+***
 
-
-*TOPOLOGIA*
+*##TOPOLOGIA*
 
 La topologia es un aspecto bastante complejo e importante a su vez. Esta, determina como ira distribuida geométricamente la red y de esta manera , implicaría por cada figura un funcionamiento y unas ventajas distintas
 
 A continuación algunas de las tipologías mas importantes : 
-
+```
 * *BUS* : Es la distribución mas sencilla y común. A su vez, es importante resaltar que debido a su funcionamiento la red no esta comprometida si falla alguno de los equipos involucrados, ya que su distribución geométrica es en "linea recta ".
 
 * *ESTRELLA* : Esta distribución esta compuesta por varios equipos, uno de ellos denominado el CONCENTRADOR. El concentrador desempeña las funciones de un CONMUTADOR, es decir, todo mensaje o archivo enviado debe pasar por este para poder llegar a su destino. El principal enemigo de esta topología son los Ciberataques, los cuales podrían saturarlo de solicitudes, lo que no permitirá mas el paso de datos , provocando un colapso en la red
 
 * *ANILLO* : Su distribución geometrica es un circulo ( en 2D). Posee un flujo en una sola dirección y todos los datos que viajan por la red pasan por todos los equipos. El único inconveniente de esta red, es que es en SERIE, es decir, al fallar, bloquearse o posible colapso de un equipo presente en la red, esta totalmente quedaría inservible
+```
 
+***
 
-
-*INTERREDES (INTERNETWORKING)*
+*#INTERREDES (INTERNETWORKING)*
 
 Si bien sabemos, a diario muchas personas necesitan establecer algún tipo de comunicación con otra persona desde cualquier lugar del mundo. Por ejemplo, los mercados suelen utilizar las redes para establecer negocios desde un país a otro o siendo mas específicos, desde una misma ciudad. Surge un inconveniente el cual cada persona puede o no estar conectada a una red diferente con un protocolo especifico ( definiremos este termino mas adelante), y al pasar la información de una red a otra puede suceder que haya un problema al poder identificar los datos y de esta manera , no serian leídos por el receptor. El INTERNETWORKING surge de para dar solucion a este inconveniente , de manera que se garantiza que un usuario desde cualquier lugar del mundo, podrá enviar de manera exitosa un mensaje a un usuario en una red diferente
 
 
-*REDES BASADAS EN NIVELES*
+*#REDES BASADAS EN NIVELES*
 
 En este tipo de redes el intercambio de información es difícil por los siguientes motivos:
 
@@ -78,23 +85,27 @@ En este tipo de redes el intercambio de información es difícil por los siguien
 * Poner datos sobre la red y enviarlos
 
 Cada capa de la red, ofrece ciertos servicios a las capas superiores de la siguiente manera:
-
+```
 * ==> **CAPAS**
 
 Uso de los servicios de la capa N-1    ===>    N  ====> Suministro para el nivel N+1
-                                            
+```                                         
+***
 
-*FUNCIONAMIENTO DE UNA RED*
+*#FUNCIONAMIENTO DE UNA RED*
 
 
 Para garantizar el funcionamiento de una red , es necesario tener en cuenta dos conceptos explicados con anterioridad : NODOS y ENLACES. Una vez garantizados estos dos elementos , es necesario tener en cuenta que debe existir datos o archivos que se van a compartir en la comunicación. A su vez introduciremos un concepto fundamental que son los PROTOCOLOS. los PROTOCOLOS  son un conjunto de reglas y procedimientos para comunicarse. Existen muchos protocolos , cada uno de ellos funciona en varios niveles de la red ( y cada nivel describe su función especifica). Los protocolos garantizan un orden entre dos elementos fundamentales , el EMISOR y el RECEPTOR. 
 
+```
 El *EMISOR* se encarga de dividir los datos en secciones mas pequeñas, luego agrega la dirección donde irán a parar los datos ( dirección de direccionamiento) , luego se preparan los datos para la transmisión real a través de un dispositivo llamado TARJETA ADAPTADORA DE RED. luego se inicia la transmisión hacia el cable de red
 
 El *RECEPTOR* se encarga de extraer los paquetes de datos ( a través de la tarjeta adaptadora de red) , luego elimina de los paquetes de datos toda la información de transmisión agregados por el emisor, luego copia los datos en un buffer para reagruparlos y luego se convierten a un formato donde la respectiva aplicación que hará uso de ellos, podrá analizarlos y luego dar evidencia de ellos
+```
+***
 
+*#MODELOS DE REFERENCIA*
 
-*MODELOS DE REFERENCIA*
-
+```
 Los modelos de referencia son aquellos que definen un alcance y la arquitectura de un sistema, es decir, puede modelarse como un gráfico del sistema. También se pueden definir como modelos que proporcionan una visión integrada de alto nivel de una tecnología y sus datos correspondientes. Se puede utilizar como referencia para la construcciones modelos similares
-
+```
