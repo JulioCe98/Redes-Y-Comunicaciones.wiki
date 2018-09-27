@@ -102,20 +102,20 @@ Utilizadas para redes LAN , ya que permite:
 ==> 2^29 bloques de direcciones corresponde al 12,5% del total del espacio de direccionamiento IPV4
 
 ==> 2^21 REDES
-
+```
 Descripción
-
+```
 I III primeros bits , siempre son 1 1 y 0
 
 II XXI bits siguientes identifican la RED
 
 III VIII identifican el HOST
+```
 
-
-1.4**Clase D** 
-
+1.4 **Clase D** 
+```
 Uso de comunicaciones MULTICAST, enviar mensajes desde un HOST hacia un grupo de HOSTS dentro de la red
-
+```
 Descripción
 
 ```
@@ -123,13 +123,14 @@ Descripción
 ```
 
 
-**Clase E** 
+1.5 **Clase E** 
 
- Uso netamente experimental. Sus 4 primeros bits son 1111
-
+ Uso netamente experimental. 
+```
+I Sus 4 primeros bits son 1111
+```
 
 2 **DIRECCIONES CLASSLESS** 
-
 
 Elimina la idea de clases tradicionales y la noción del campo de subred en la dir IP.Solamente se habla de :
 ```
