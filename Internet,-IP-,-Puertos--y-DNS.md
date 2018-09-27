@@ -139,15 +139,17 @@ Elimina la idea de clases tradicionales y la noción del campo de subred en la d
 * Mascara del prefijo
 ```
 
+***
 **#PUERTOS**
 
 Las computadoras que poseen IP tienen miles de puertos lógicos. Estos no son medios físicos. Cada uno de los puertos se identifica entre 1 y 65535. Cada puerto tiene un servicio en particular : 
-
+```
 * ==> Puerto 80 es para HTTP (Conexiones Entrantes)
 
 * ==> Puerto entre 1 y 1023 están reservados para servicios "finger" (FTP, HTTP, IMAP)
+```
 
-
+***
 **DNS**
 
 DNS se introdujo cuando muchos se dieron cuenta que los seres humanos no eran muy buenos recordando direcciones IP. 
@@ -190,3 +192,4 @@ En este nivel también se encuentran dominios asignados a países  :
 * Es
 ```
 Nota: Con el paso del tiempo se pueden crear nuevos dominios....!
+***
