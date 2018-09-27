@@ -4,7 +4,7 @@
 Primero que todo es importante saber que es el esquema mas utilizado actualmente. Esta compuesto por un **RECEPTOR** que devuelve una respuesta y un **EMISOR** que envía la respuesta al receptor antes mencionado.
 
 ***
-PROCESOS
+**PROCESOS**
 
 1 **PROCESO SERVIDOR** 
 
