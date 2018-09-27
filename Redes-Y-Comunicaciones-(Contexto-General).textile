@@ -16,10 +16,12 @@ Hoy en dia la RED es solamente es conocida por compartir recursos como impresora
 
 la RED esta compuesta por elementos físicos y lógicos. 
 
-```
 Los elementos físicos son tangibles y están compuestos por NODOS y ENLACES . Un ejemplo de elemento físico es la red de conexión de los ferrocarriles, donde los nodos serian las estaciones donde puedes subirte al tren y las vías serian los enlaces. 
 
-Ahora, contextualizando a nuestro interés NODO seria cualquier dispositivo que funcionara como receptor o emisor de señal. Los ENLACES estarían conformados por redes de cable que en algunos casos seria la famosa FIBRA OPTICA.
+```
+Ahora, contextualizando a nuestro interés NODO seria cualquier dispositivo que funcionara como receptor o emisor de señal. 
+
+Los ENLACES estarían conformados por redes de cable que en algunos casos seria la famosa FIBRA OPTICA.
 
 ```
 ```
