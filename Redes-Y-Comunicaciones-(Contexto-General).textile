@@ -30,6 +30,13 @@ La redes están compuestas por :
 * *Recursos* : los recursos son todos aquellos elementos que son utilizados por la red, en este caso dispositivos como impresoras, faxes, computadoras, entre otras. A manera personal , en los recursos también están incluidos el tiempo , dinero , persona y dispositivos utilizados para el propio bien de la RED
 
 
+Sus *elementos* son : 
+
+* *Físicos : * los cuales están compuestos por Nodos y Enlaces
+
+* *Lógicos : * los cuales están compuestos por mecanismos de control y administración ( ademas de software básico de comunicaciones.
+
+
 *CLASIFICACION DE LAS REDES*
 
 la clasificación de las redes depende de la distancia geográfica de los nodos  : 
@@ -44,6 +51,7 @@ la clasificación de las redes depende de la distancia geográfica de los nodos 
 *TOPOLOGIA*
 
 La topologia es un aspecto bastante complejo e importante a su vez. Esta, determina como ira distribuida geométricamente la red y de esta manera , implicaría por cada figura un funcionamiento y unas ventajas distintas
+
 A continuación algunas de las tipologías mas importantes : 
 
 * *BUS* : Es la distribución mas sencilla y común. A su vez, es importante resaltar que debido a su funcionamiento la red no esta comprometida si falla alguno de los equipos involucrados, ya que su distribución geométrica es en "linea recta ".
@@ -51,6 +59,7 @@ A continuación algunas de las tipologías mas importantes :
 * *ESTRELLA* : Esta distribución esta compuesta por varios equipos, uno de ellos denominado el CONCENTRADOR. El concentrador desempeña las funciones de un CONMUTADOR, es decir, todo mensaje o archivo enviado debe pasar por este para poder llegar a su destino. El principal enemigo de esta topología son los Ciberataques, los cuales podrían saturarlo de solicitudes, lo que no permitirá mas el paso de datos , provocando un colapso en la red
 
 * *ANILLO* : Su distribución geometrica es un circulo ( en 2D). Posee un flujo en una sola dirección y todos los datos que viajan por la red pasan por todos los equipos. El único inconveniente de esta red, es que es en SERIE, es decir, al fallar, bloquearse o posible colapso de un equipo presente en la red, esta totalmente quedaría inservible
+
 
 
 *INTERREDES (INTERNETWORKING)*
@@ -88,5 +97,4 @@ El *RECEPTOR* se encarga de extraer los paquetes de datos ( a través de la tarj
 *MODELOS DE REFERENCIA*
 
 Los modelos de referencia son aquellos que definen un alcance y la arquitectura de un sistema, es decir, puede modelarse como un gráfico del sistema. También se pueden definir como modelos que proporcionan una visión integrada de alto nivel de una tecnología y sus datos correspondientes. Se puede utilizar como referencia para la construcciones modelos similares
-
 
