@@ -56,17 +56,17 @@ Para identificar cuales equipos se encuentran dentro de una misma red se utiliza
 
 Existen 5 clases (A,B,C,D,E), las 2 ultimas son para situaciones especiales.
 
-```
-1.1  **Clase A(Prefijo/8)** 
 
+1.1  **Clase A(Prefijo/8)** 
+```
 Se utiliza para redes con numero grande de host. Permite definir un máximo de : 
 
 ==>Host (2^24-2) restando 0.0.0.0 y 1.1.1.1
 
 ==>Red (2^7-2) restando 0.0.0.0(ruta x defecto) y 127.0.0.0(loopback)
-
+```
 Description : 
-
+```
 I Bit es 0
 
 II Siguientes VII Bits, identifican la red
@@ -74,17 +74,17 @@ II Siguientes VII Bits, identifican la red
 III XXIV restantes identifican al host
 ```
 
-```
-1.2 **Clase B(Prefijo/16)** 
 
+1.2 **Clase B(Prefijo/16)** 
+```
  Se usan en redes medianas, define  : 
 
 ==> Capacidad del bloque de direcciones 2^30 corresponde al 25% del espacio de direccionamiento de IPV4
 
 ==> Red 2^14
-
+```
 Description : 
-
+```
 I II primeros bits, 1 y 0
 
 II RED XIV Siguientes 
