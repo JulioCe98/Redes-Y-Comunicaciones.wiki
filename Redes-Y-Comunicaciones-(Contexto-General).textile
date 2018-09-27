@@ -89,17 +89,14 @@ En este tipo de redes el intercambio de información es difícil por los siguien
 * Poner datos sobre la red y enviarlos
 
 Cada capa de la red, ofrece ciertos servicios a las capas superiores de la siguiente manera:
-
 ```
-* ==> **CAPAS**
+*CAPAS*
 Uso de los servicios de la capa N-1    ===>    N  ====> Suministro para el nivel N+1
 ```    
 
-
-                                  
+                               
 ***
 *#FUNCIONAMIENTO DE UNA RED*
-
 
 Para garantizar el funcionamiento de una red , es necesario tener en cuenta dos conceptos explicados con anterioridad : NODOS y ENLACES. Una vez garantizados estos dos elementos , es necesario tener en cuenta que debe existir datos o archivos que se van a compartir en la comunicación. A su vez introduciremos un concepto fundamental que son los PROTOCOLOS. los PROTOCOLOS  son un conjunto de reglas y procedimientos para comunicarse. Existen muchos protocolos , cada uno de ellos funciona en varios niveles de la red ( y cada nivel describe su función especifica). Los protocolos garantizan un orden entre dos elementos fundamentales , el EMISOR y el RECEPTOR. 
 
@@ -109,10 +106,8 @@ El *EMISOR* se encarga de dividir los datos en secciones mas pequeñas, luego ag
 El *RECEPTOR* se encarga de extraer los paquetes de datos ( a través de la tarjeta adaptadora de red) , luego elimina de los paquetes de datos toda la información de transmisión agregados por el emisor, luego copia los datos en un buffer para reagruparlos y luego se convierten a un formato donde la respectiva aplicación que hará uso de ellos, podrá analizarlos y luego dar evidencia de ellos
 ```
 
-
 ***
 *#MODELOS DE REFERENCIA*
-***
 
 ```
 Los modelos de referencia son aquellos que definen un alcance y la arquitectura de un sistema, es decir, puede modelarse como un gráfico del sistema. También se pueden definir como modelos que proporcionan una visión integrada de alto nivel de una tecnología y sus datos correspondientes. Se puede utilizar como referencia para la construcciones modelos similares
