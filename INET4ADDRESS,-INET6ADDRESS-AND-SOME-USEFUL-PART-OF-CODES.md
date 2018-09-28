@@ -19,8 +19,8 @@ este metodo retorna true si y solo si la dirección es escensialmente IPV4 cubie
 
 Si cumple la anterior condición, se pueden extraer los últimos 4 bytes del arreglo retornado por getBytes() y usar estos datos para crear un Inet4Address (raramente se necesita hacer esto).
 ```
-
 ***
+
 **LA CLASE NetworkInterface **
 
 1. Representa una dirección IP local. Puede ser una interface física ( como una tarjeta Ethernet adicional, comunes en firewalls and routers) o virtual unido al mismo hardware físico.
