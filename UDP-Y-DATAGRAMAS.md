@@ -92,6 +92,7 @@ Se utiliza tanto para enviar como para recibir DatagramPackets . Después de cre
 
 **CONSTRUCTORES**
 
+
 **I DatagramSocket(int puerto) throws SocketException**
 
 Crea un DatagramSocket con un numero de puerto elegido de forma aleatoria. Se utiliza del lado del cliente
