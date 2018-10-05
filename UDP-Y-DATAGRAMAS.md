@@ -55,30 +55,30 @@ Permite empaquetar los mensajes para poder hablar de unidades de información au
 
 **CONSTRUCTORES**
 
-I. ** DatagramPacket (byte buf[] , int long) **
+**I.  DatagramPacket (byte buf[] , int long) **
 
 Se usa solamente un buffer de bytes  y una longitud. Se utiliza para recibir datos a través de un DatagramSocket ( equivale a crear un buzo de entrada de datos)
 
-I ** DatagramPacket  ( byte buf[], int longitud, InetAddress dir, int puerto)
+**II  DatagramPacket  ( byte buf[], int longitud, InetAddress dir, int puerto)
 
 El segundo añade una especificación de la dirección y el puerto de destino , que es utilizada por un DatagramSocket para determinar a donde se enviaran los datos del paquete
 
 
 **METODOS DE INSTANCIA **
 
-i ** InetAddress getAddress()**
+**i  InetAddress getAddress()**
 
 Devuelve la dirección IP del destino. Se utiliza para envios
 
-ii ** int getPort()**
+**ii  int getPort()**
 
 Devuelve el numero del puerto remoto hacia el cual va dirigido el DatagramPacket
 
-iii ** byte[] getData()**
+**iii  byte[] getData()**
 
 Devuelve un arreglo de bytes con los datos contenidos en el datagrama. Se utiliza para recuperar los datos del datagrama después de haberlo recibido
 
-iv ** int getLength()**
+**iv int getLength()**
 
 Devuelve la longitud de los datos validos contenidos en el arreglo de bytes, que se obtendrían con el método getData(). Habitualmente no coincide con la long del arreglo de bytes.
 
@@ -92,14 +92,13 @@ Se utiliza tanto para enviar como para recibir DatagramPackets . Después de cre
 
 **CONSTRUCTORES**
 
-I ** DatagramSocket(int puerto) throws SocketException**
+**I DatagramSocket(int puerto) throws SocketException**
 
 Crea un DatagramSocket con un numero de puerto elegido de forma aleatoria. Se utiliza del lado del cliente
 
-II **DatagramSocket (int puerto) throws SocketException**
+**II DatagramSocket (int puerto) throws SocketException**
 
 Crea un DatagramSocket que escucha en el numero de puerto especificado. Se utiliza del lado del servidor. Para enlazar un puerto libre aleatorio , puede especificarse un numero de puerto igual a 0
-
 
 
 
