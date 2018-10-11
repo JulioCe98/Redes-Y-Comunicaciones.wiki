@@ -65,19 +65,19 @@ El segundo añade una especificación de la dirección y el puerto de destino , 
 
 **METODOS DE INSTANCIA **
 
-** I  InetAddress getAddress()**
+**I  InetAddress getAddress()**
 
 Devuelve la dirección IP del destino. Se utiliza para envios
 
-** II  int getPort()**
+**II  int getPort()**
 
 Devuelve el numero del puerto remoto hacia el cual va dirigido el DatagramPacket
 
-** III  byte[] getData()**
+**III  byte[] getData()**
 
 Devuelve un arreglo de bytes con los datos contenidos en el datagrama. Se utiliza para recuperar los datos del datagrama después de haberlo recibido
 
-** IV int getLength()**
+**IV int getLength()**
 
 Devuelve la longitud de los datos validos contenidos en el arreglo de bytes, que se obtendrían con el método getData(). Habitualmente no coincide con la long del arreglo de bytes.
 
@@ -102,6 +102,6 @@ Crea un DatagramSocket que escucha en el numero de puerto especificado. Se utili
 
 
 
-
+***
 
 
