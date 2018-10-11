@@ -78,9 +78,9 @@ IV **Desplazamiento del fragmento** : Indica a que parte del paquete actual pert
 
 V **Campo TTL** : Tiempo de vida , es un contador que se utiliza para limitar el tiempo de vida de un paquete. Se decrementa en cada salto, esto evita que los paquetes anden vagando eternamente.
 
-VI ** Campo Dirección de origen y Dirección de destino** : Indican las direcciones IP de las interfaces de red de la fuente y destino
+VI **Campo Dirección de origen y Dirección de destino** : Indican las direcciones IP de las interfaces de red de la fuente y destino
 
-VII * Campo Opciones* : se diseño para proporcionar un recurso que permitiera que las versiones subsiguientes del protocolo incluyeran información que no estuviese en el diseño original
+VII **Campo Opciones** : se diseño para proporcionar un recurso que permitiera que las versiones subsiguientes del protocolo incluyeran información que no estuviese en el diseño original
 
 VIII **Opción seguridad** : indica que tan secreta es la información
 
@@ -177,5 +177,12 @@ Algunos encabezados tienen formato fijo, otros contienen un numero variable de o
 ```
 
 Datagramas que usan este encabezado de extension se llaman **JUMBOGRAMAS**. Son importantes para el uso de supercomputadoras que deben transferir con eficiencia GB de datos a través de internet.
+
+
+***
+
+**Protocolos de control en internet**
+
+Internet posee varios protocolos de control complementarios que se utilizan en la capa de red, como ICMP, ARP y DCHP
 
 
