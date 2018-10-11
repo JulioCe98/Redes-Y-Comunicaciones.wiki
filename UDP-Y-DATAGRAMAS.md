@@ -54,16 +54,16 @@ Permite empaquetar los mensajes para poder hablar de unidades de información au
 
 **CONSTRUCTORES**
 
-** I.  DatagramPacket (byte buf[] , int long) **
+**I.  DatagramPacket (byte buf[] , int long)**
 
 Se usa solamente un buffer de bytes  y una longitud. Se utiliza para recibir datos a través de un DatagramSocket ( equivale a crear un buzo de entrada de datos)
 
-** II  DatagramPacket  ( byte buf[], int longitud, InetAddress dir, int puerto)**
+**II  DatagramPacket  ( byte buf[], int longitud, InetAddress dir, int puerto)**
 
 El segundo añade una especificación de la dirección y el puerto de destino , que es utilizada por un DatagramSocket para determinar a donde se enviaran los datos del paquete
 
 
-**METODOS DE INSTANCIA **
+**METODOS DE INSTANCIA**
 
 **I  InetAddress getAddress()**
 
