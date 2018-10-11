@@ -52,5 +52,130 @@ La comunicación en internet funciona de la siguiente manera:
 
 ***
 
+**Protocolo IPv4**
+
+Un datagrama IPv4 consiste en 2 partes :
+
+```
+1) Encabezado (parte fija de 20 bytes y una parte opcional de long variable)
+2) Cuerpo o carga útil
+
+**Nota : los datos se transmiten en orden de izquierda a derecha y de arriba hacia abajo, comenzando por el bit de mayor orden del campo Version.
+``` 
+
+I El campo **Version** : lleva el registro de la versión del protocolo al que pertenece el datagrama
+
+II **Campo servicio diferenciado** : Distingue entre las diferentes clases de servicios
+
+III **Campo tipo de servicio** : Contaba con 3 bits para indicar la prioridad y 3 bits para indicar si a un host le preocupaba mas el retardo
+
+
+III **Campo long total** : Incluye todo el datagrama ( encabezado y datos (long max 65535))
+
+III **Campo Identificación** : Es necesario para que el host de destino determine a que paquete pertenece un fragmento recién llegado
+
+IV **Desplazamiento del fragmento** : Indica a que parte del paquete actual pertenece este fragmento.
+
+V **Campo TTL** : Tiempo de vida , es un contador que se utiliza para limitar el tiempo de vida de un paquete. Se decrementa en cada salto, esto evita que los paquetes anden vagando eternamente.
+
+VI ** Campo Dirección de origen y Dirección de destino** : Indican las direcciones IP de las interfaces de red de la fuente y destino
+
+VII * Campo Opciones* : se diseño para proporcionar un recurso que permitiera que las versiones subsiguientes del protocolo incluyeran información que no estuviese en el diseño original
+
+VIII **Opción seguridad** : indica que tan secreta es la información
+
+IX **Opcion de Enrutamiento estricto desde el origen** : proporciona la ruta completa desde el origen hasta el destino como una secuencia de direcciones IP
+
+X **Opcion Enrutamiento libre desde el origen** : requiere que el paquete pase por los enredadores indicados en la lista
+
+XI **Opcion de registrar ruta** : indica a cada enrutador a lo largo de la ruta que adjunte su dirección IP
+
+XII **Opcion estampa de tiempo** : es como la opción de registrar ruta  
+
+
+***
+**SUBREDES**
+
+Dividir el bloque de direcciones en varias partes para uso interno en forma de múltiples redes, pero actual como una sola red para el mundo exterior. Lo anterior es la definición de **subredes**
+
+***
+
+**IPV6**
+
+Como IPv4 estaba cerca de quedarse sin direcciones. La única solución fue cambia a direcciones mas grandes IPV6 (utilizando direcciones de 128 bits)
+
+Antes de establecer IPV6, se recibieron múltiples propuestas incluyendo:
+
+1) Operar TCP sobre CLNP , el protocolo de capa de red diseñado para OSI. (direcciones de 160 bits)
+
+
+***
+**VENTAJAS DE IPV6**
+
+```
+i) Ipv6 tiene direcciones mas largas que IPv4 (128 bits)
+
+ii) IPv6 simplifica el encabezado. Solo contiene 7 campos en comparación con los 13 de IPv4. Este cambio permite a los enredadores procesar los paquetes con mas rapidez 
+
+iii) Soporte mejorado para las opciones. Los campos que que antes eran requeridos ahora so opcionales
+
+iv) Gran avance en la seguridad. 
+
+v) Enfasis en la calidad del servicio
+```
+
+
+***
+**Encabezado principal de IPv6**
+
+El campo **Version** siempre es 6 para IPv6 y 4 para IPv4
+
+El campo **Servicios diferenciados** se utiliza para distinguir la clase de servicio para los packages con distintos requerimientos de entrega en tiempo real
+
+El campo **Etiqueta de flujo** proporciona el medio para que un origen y un destino marquen grupos de paquetes que tengan los mismos requerimientos y que la red deba tratar de la misma forma, para formar una seudoconexion.
+
+El campo **Longitud de carga útil** indica cuantos bytes van después del encabezado de 40 bytes
+
+El campo **Siguiente encabezado** revela el secreto. La razón por la que pudo simplificarse el encabezado es que puede haber encabezados adicionales de extension opcionales
+
+El campo **Limite de saltos** se usa para que los paquetes no vivan eternamente
+
+Campos **Direccion de origen y Dirección de destino** 
+
+
+***
+**Encabezados de extension**
+
+Estos encabezados se pueden usar para proporcionar información adicional, pero codificada de una manera eficiente. Existen 6 tipos de encabezados : 
+
+1) Opciones salto x salto
+2) Opciones de destino
+3) Enrutamiento
+4) Fragmentacion
+5) Autenticacion
+6) Carga útil de seguridad cifrada
+
+Algunos encabezados tienen formato fijo, otros contienen un numero variable de opciones de longitud variable.En estos, cada elemento esta codificado como una tupla <tipo, longitud , valor> : 
+
+**Tipo** : es un campo de 1 byte que indica la opción de la que se trata. Los 2 primeros bits indican a los enredadores, lo que tienen que hacer.  Posibilidades son : omitir la opción, descartar paquete, descartar y enviar devuelta el paquete ICMP, descartar pero no enviar el paquete ICMP para direcciones multidifusion
+
+**Longitud** : también es un campo de 1 byte e indica la longitud del valor (0 a 255 bytes ). 
+
+**Valor** es cualquier info requerida de hasta 255 bytes
+
+```
+1) Como todos los encabezados de extension, estos comienzan con un byte que indica el tipo de encabezado que sigue. 
+
+2)le sigue un byte que indica la long del encabezado salto x salto en bytes excluyendo los primeros 8 bytes que son obligatorios
+
+3) Siguientes 2 bytes indican que esta opción define el tamaño del datagrama (code 194) y que el tamaño es un numero de 4 bytes
+
+4) Ultimos 4 bytes indican el tamaño del datagrama.
+
+5) No se permiten tamaños menores a 65536 bytes , pues el primer enrutador descartara el paquete y devolverá un mensaje ICMP de error.
+
+```
+
+Datagramas que usan este encabezado de extension se llaman **JUMBOGRAMAS**. Son importantes para el uso de supercomputadoras que deben transferir con eficiencia GB de datos a través de internet.
 
 
