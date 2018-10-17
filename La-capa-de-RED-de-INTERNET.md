@@ -185,4 +185,40 @@ Datagramas que usan este encabezado de extension se llaman **JUMBOGRAMAS**. Son 
 
 Internet posee varios protocolos de control complementarios que se utilizan en la capa de red, como ICMP, ARP y DCHP
 
+**ICMP**
 
+Los enredadores supervisan el funcionamiento de internet. Cuando ocurren fallas inesperadas durante el procesamiento de un paquete en un enrutador, el protocolo ICMP informa sobre el evento al emisor. Este protocolo, también se utiliza para probar internet.
+
+```
+DESTINATION UNREACHABLE : no se pudo entregar el paquete
+
+TIME EXCEEDED : el tiempo de vida llego a cero (uso en el traceroute)
+
+PARAMETER PROBLEM : campo de encabezado invalido
+
+SOURCE QUENCH : paquete regulador
+
+REDIRECT : enseña a un enrutador la geografia
+
+ECHO AND ECHO REPLY : verifica si una maquina is alive
+
+TIMESTAMP REQUEST/REPLY : igual que la de echo, pero
+con marca de tiempo
+
+ROUTER ADVERTISEMENT/SOLICITATION : busca un enrutador cercano
+```
+
+**ARP**
+
+Cuando se necesita por ejemplo saber quien tiene x dirección IP, se hace un proceso de pregunta y respuesta. A este protocolo se le denomina ARP.
+
+Una ventaja de usar ARP en lugar de archivos de configuración es su simpleza. El admin del sistema solo tiene que asignar a cada maquina una dir IP y decidir respecto a las mascaras de subred. ARP se hace cargo del resto
+
+
+**DHCP**
+
+Como ARP necesita que cada host tenga configurada su dirección IP, resulta muy tedioso y se origino el protocolo DHCP. Con DHCP, cada red debe tener un servidor DHCP responsable de la configuración. 
+
+Al iniciar una computadora, esta tiene integrada una dirección Ethernet u otro tipo de dirección de capa de enlace de datos en la NIC, pero no cuenta con dir IP. De forma parecida al ARP, el hosts difunde una solicitud de una dirección ip en su red. Para ello usa un paquete llamado **DHCP DISCOVER** . Este, llega al servidor DHCP , y este asigna una dirección IP libre y la envía al host en un paquete DHCP OFFER. (para que esto pueda funcionar incluso cuando los host no tienen dir IP, el server identifica a un hosts mediante su dir Ethernet)
+
+Se utiliza una tecnica denominada **arrendamiento** para que no se desperdicien direcciones ip si no se están utilizando. Suele asignarse direcciones ip por x tiempo, y justo antes de que expire el hosts debe pedir una renovación al DHCP. Si no puede hacerla o la rechaza, tal vez el host ya no pueda usar la dir IP que recibió antes
