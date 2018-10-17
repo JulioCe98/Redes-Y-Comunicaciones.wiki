@@ -92,7 +92,7 @@ Se utiliza tanto para enviar como para recibir DatagramPackets . Después de cre
 **CONSTRUCTORES**
 
 
-**I DatagramSocket(int puerto) throws SocketException**
+**I DatagramSocket() throws SocketException**
 
 Crea un DatagramSocket con un numero de puerto elegido de forma aleatoria. Se utiliza del lado del cliente
 
@@ -100,8 +100,53 @@ Crea un DatagramSocket con un numero de puerto elegido de forma aleatoria. Se ut
 
 Crea un DatagramSocket que escucha en el numero de puerto especificado. Se utiliza del lado del servidor. Para enlazar un puerto libre aleatorio , puede especificarse un numero de puerto igual a 0
 
+**III DatagramSocket(int puerto, InetAddres local) throws SocketException
 
+Crea un DatagramSocket que escucha por el puerto especificado y se enlaza a la dirección local "local".  Util cuando el server tiene mas de una tarjeta de red
+
+
+**METODOS DE INSTANCIA**
+
+**I void send(DatagramPacket paquete) throws IOException**
+
+Envia el paquete "paquete" hacia la red. Si se envían hacia un destino inalcanzable se genera una excepción
+
+**II void receive(DatagramPacket paquete) throws IOException**
+
+Recibe un unico paquete UDP, dentro del DatagramPacket especificado en el parámetro "paquete". Se espera que el paquete determine la dir IP , el puerto de su origen, contenido y long de datos.
+
+
+**III InetAddress getLocalAddress()**
+
+Devuelve la dir local a la cual se encuentra enlazado el DatagramSocket
+
+**IV int getLocalPort()**
+
+Devuelve el numero del puerto en el cual el DatagramSocket esta escuchando
+
+**V void close()**
+
+Cierra el DatagramSocket
+
+**VI InetAddress getInetAddress()**
+
+Devuelve la InetAddres a la cual esta conectado el DatagramSocket.
+
+**VII int getPort()**
+
+Devuelve el puerto al cual esta conectado el DatagramSocket o -1 si no esta conectado
+
+
+**EXTRAS**
+
+```
+1) void setSoTimeout(int timeout) trows SocketException
+2) int getSoTimeout() throws SocketException
+3) void setSendBufferSize(int size) throws SocketException
+4) int getSendBufferSize() throws SocketException
+5) void setReceiveBufferSize(int size) throws SocketException
+6) int getReceiveBufferSize()
+```
 
 ***
-
 
